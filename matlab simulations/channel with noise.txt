@@ -1,0 +1,7 @@
+noise_added_modulated_signal = awgn(modulated_signal,10,'measured');
+noise_added_modulated_signal = noise_added_modulated_signal/10;
+figure(4);
+plot(n_carrier, modulated_signal);xlabel('time');ylabel('Amplitude');title('modulated signal')
+hold on
+plot(n_carrier, noise_added_modulated_signal);xlabel('time');ylabel('Amplitude');title('noise and attenuated modulated signal');
+legend('Modulated Signal','Modulated signal with AWGN and Attenuation')

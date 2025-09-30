@@ -1,0 +1,16 @@
+clear all;clc;
+t=0:0.001:2;
+Fm=1;
+x_sin=sin(2*pi*Fm*t);
+x_with_noise=rand(1,length(t));
+x = x_sin + x_with_noise;
+
+Fs = 200;
+n = 0:1/(Fs):2;
+y = sin(2*pi*Fm*n);
+
+figure(1);
+subplot(2,1,1);
+plot(t,x);xlabel('time');ylabel('amplitude');title('continious sin(2 pi Fm t)');
+subplot(2,1,2);
+stem(n,y);xlabel('time');ylabel('amplitude');title('sampled sin(2 pi Fm n)');

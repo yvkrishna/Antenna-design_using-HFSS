@@ -1,0 +1,23 @@
+$begin 'Reduced Matrix Header'
+	Version='16.0'
+	BigEndian=false
+	ByteOrder=1094861636
+	DataFormat='BINARY'
+	DataPrecision='Double'
+	TreeCotree=0
+	CentralWaveNumber=5.2396125548792043e+01
+	ReducedSize=20
+	ExcitationSize=1
+	NumPortModes=1
+	BoundMatrixStartNum=3
+	NumMatrices=5
+	BoundRhsStartNum=2
+	NumRhss=2
+	BoundaryID0=0
+	BoundaryID1=4
+	ErrorTolerance=1.3093073414159541e-03
+	MaxSolutions=30
+	NumTFEMMatrices=12
+	StartWaveNumber=3.1437675329275223e+01
+	EndWaveNumber=7.3354575768308862e+01
+$end 'Reduced Matrix Header'
